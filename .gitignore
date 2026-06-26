@@ -1,0 +1,13 @@
+# Claude Code 로컬 설정
+.claude/
+
+# 빌드 산출물
+*.o
+*.a
+*.class
+/jvm
+/javac
+build/
+
+# OS
+.DS_Store
